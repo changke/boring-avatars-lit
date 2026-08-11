@@ -1,0 +1,11 @@
+assets/
+src/
+tests/
+.vscode/
+.editorconfig
+build.mjs
+eslint.config.*
+index.html
+tsconfig.json
+dest/
+.ox*
