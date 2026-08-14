@@ -1,4 +1,4 @@
-import {html, LitElement} from 'lit';
+import {html, css, LitElement} from 'lit';
 import {customElement, property} from 'lit/decorators.js';
 
 import drawBauhaus from './variants/bauhaus';
@@ -10,6 +10,16 @@ import drawSunset from './variants/sunset';
 
 @customElement('boring-avatar')
 export class BoringAvatar extends LitElement {
+  static styles = css`
+    :host {
+      display: inline-block;
+    }
+    :host([auto]) svg {
+      width: 100%;
+      height: 100%;
+    }
+  `;
+
   @property() accessor name = 'Noname';
   @property() accessor variant = 'beam';
   @property({type: Boolean}) accessor square = false;
